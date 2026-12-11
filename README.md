@@ -1,7 +1,7 @@
 # QB2027_Bora
 
 **Name:** Jitul Bora  
-**Email:** jitbor@iu.edu
+**Email:** jitbora@iu.edu
 
 # About me
 
